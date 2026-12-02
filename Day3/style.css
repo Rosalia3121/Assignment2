@@ -1,0 +1,225 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.nav{
+    width: 100%;
+    background-color: darkgreen;
+    padding: 0.8rem 0;
+}
+.nav-ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 70%;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.ulli{
+    font-size: 22px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* styling background image */
+.bg-ing{
+    width: 100%;
+    height: 60vh;
+    background-image: url(img1.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bg-ing2{
+    width: 100%;
+    height: 60vh;
+    background-image: url(img2.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-par{
+    color: white;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 40px;
+    letter-spacing: 5px;
+    background-color: darkgreen;
+    padding: 0 .6rem;
+}
+.pix-sect{
+    font-size: 25px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    background-color: darkgreen;
+    color: white;
+    width: 22%;
+    margin: 0 auto;
+    text-align: center;
+}
+.self1{
+    color: royalblue;
+    text-align: justify;
+    text-transform: capitalize;
+    line-height: 1.6;
+    background-color: lightblue;
+}
+.back{
+    background-color: lightblue;
+}
+.wrapper{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+}
+.div1, .div2, .div3, .div4{
+    width: 24.8%;
+    height: inherit;
+}
+.div1{
+    background-image: url(img1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.div-ing{
+    width: 100%;
+    height: inherit;
+    object-fit: cover;
+    object-position: center;
+}
+.div3{
+    background-image: url(img1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.div-ing2{
+    width: 100%;
+    height: inherit;
+}
+.wrapper2{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
+}
+.div5{
+    width: 45%;
+    height: inherit;
+    text-align: justify;
+    font-size: 25px;
+}
+.div6{
+    width: 54.8%;
+    height: inherit;
+    background-image: url(img1.jpg);
+    background-position:center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* .wrapper{
+    width: 100%;
+    height: inherit;
+} */
+.div7, .div8, .div9, .div10{
+    width: 25%;
+    height: inherit;
+}
+.div7{
+    background-image: url(img2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.div-ing2{
+width: 100%;
+height: inherit;
+}
+.div9{
+    background-image: url(img2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.div-ing3{
+    width: 100%;
+    height: inherit;
+}
+.div11{
+    width: 45%;
+    height: inherit;
+    text-align: justify;
+    font-size: 25px;
+}
+.div12{
+    width: 54.8%;
+    background-image: url(img2.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    color: plum
+}
+body{
+    background: url(img1.jpg) no-repeat;
+    background-size: cover;
+    background-color: #fff;
+}
+.registration-form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+}
+.registration-form h1{
+    font-size: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 40px 0;
+}
+.registration-form p{
+    font-size: 20px;
+    margin: 15px 0;
+}
+.registration-form input{
+    font-size: 16px;
+    padding: 15px 10px;
+    width: 100%;
+    border: 0;
+    border-radius: 5px;
+    outline: none;
+}
+.registration-form button{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+    padding: 10px 15px;
+    width: 50%;
+    border: 0;
+    border-radius: 5px;
+    background-color: #fff;
+}
+.registration-form button:hover{
+    color: blue;
+}
+
+
+
+
+
+
+
+
